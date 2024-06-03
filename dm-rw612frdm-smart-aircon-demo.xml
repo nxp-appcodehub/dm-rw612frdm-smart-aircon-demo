@@ -1,0 +1,30 @@
+<data:item xmlns:data="data" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="data ../../xsd/alp.xsd" id="dm-rw612frdm-smart-aircon-demo" type="demo" format="projectfile" versionSchema="1.0.0" name="RW612FRDM Smart AirCon Demo">
+    <display_title>
+        RW612-FRDM Smart AirCon Demo
+    </display_title>
+    <overview>
+        <![CDATA[Smart AirCon demo based on the  RW612-FRDM board, featuring:<br /><ul><li>Voice UI using NXP's voice intelligent technology (VIT) and VoiceSeeker.</li><li>Voice command engine feature of VIT.<br /></li><li>Graphics using LVGL Open-Source library.<br /></li><li>4ch VoiceSeeker configuration with adaptive beamformer.<br /></li></ul>]]>
+    </overview>
+    <toolchains>
+        <toolchain name="mcux"></toolchain>
+    </toolchains>
+    <families>
+        <family name="rw"></family>
+    </families>
+    <nxp_compatible_hw>
+        <hw id="FRDM-RW612"></hw>
+    </nxp_compatible_hw>
+    <nxp_ebh_hw>
+        <ebh id="nxp_lcd_par_s035"></ebh>
+    </nxp_ebh_hw>
+    <peripherals>
+        <peripheral name="display"></peripheral>
+    </peripherals>
+    <categories>
+        <category name="graphics"></category>
+        <category name="rtos"></category>
+        <category name="voice"></category>
+        <category name="ui"></category>
+        <category name="hmi"></category>
+    </categories>
+</data:item>

@@ -1,0 +1,11 @@
+# MCUXpresso settings and build folders
+.settings/
+Debug/
+Release/
+**/Debug/
+**/Release/
+**/build/
+*.bak
+*.launch
+*_debug.binlanguage.settings.xml
+/.metadata/
